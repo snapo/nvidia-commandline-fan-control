@@ -49,10 +49,10 @@ Get list of available commands.
 
 - `nvidia-fancontrol.c` – the entire source code
 - `README.md` – this file
-
+- 
 ## Compilation
 
 ```bash
 gcc -o nvidia-fancontrol nvidia-fancontrol.c -ldl
 ```
-```
+
